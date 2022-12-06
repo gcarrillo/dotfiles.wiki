@@ -1,1 +1,1 @@
-To install the dotfiles included in this repository, run the `myinstaller.sh` script.
+To install the dotfiles included in this repository, first run the `myinstaller.sh` script.  Then, run `vim/vim-plug_setup.sh`.
