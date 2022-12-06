@@ -1,1 +1,1 @@
-Welcome to the dotfiles wiki!
+To install the dotfiles included in this repository, run the `myinstaller.sh` script.
